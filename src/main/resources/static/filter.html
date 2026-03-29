@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>过滤器模式</title>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/action.js" defer></script>
+</head>
+<body data-page="filter">
+<main class="shell">
+  <section class="page-header">
+    <a class="back-link" href="index.html">返回首页</a>
+    <p class="eyebrow">Filter Pattern</p>
+    <h1>过滤器模式</h1>
+    <p class="hero-text">勾选需要的过滤器后，对输入内容进行处理并展示输出结果。</p>
+  </section>
+
+  <section class="card form-card">
+    <div class="field">
+      <label for="filterValue">原始字符串</label>
+      <input type="text" id="filterValue" value="abc-123_hello!" placeholder="请输入待处理字符串">
+    </div>
+    <div class="checkbox-group">
+      <label class="checkbox-item">
+        <input type="checkbox" id="useFilter1" checked>
+        <span>过滤器 1：仅保留字母、数字和下划线</span>
+      </label>
+      <label class="checkbox-item">
+        <input type="checkbox" id="useFilter2">
+        <span>过滤器 2：将结果转换为大写</span>
+      </label>
+    </div>
+    <div class="button-row">
+      <button type="button" id="runFilterBtn">开始过滤</button>
+    </div>
+    <div class="result" id="filterResult">等待过滤结果...</div>
+  </section>
+</main>
+</body>
+</html>

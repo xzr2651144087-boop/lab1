@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>代理模式</title>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/action.js" defer></script>
+</head>
+<body data-page="proxy">
+<main class="shell">
+  <section class="page-header">
+    <a class="back-link" href="index.html">返回首页</a>
+    <p class="eyebrow">Proxy Pattern</p>
+    <h1>代理模式</h1>
+    <p class="hero-text">通过代理对象统一管理车辆列表，支持查询、登记和删除操作。</p>
+  </section>
+
+  <section class="proxy-grid">
+    <section class="card">
+      <h2>车辆列表</h2>
+      <p class="section-text">点击刷新可重新拉取当前车辆信息，列表中的删除按钮会直接发起删除。</p>
+      <div class="button-row">
+        <button type="button" id="refreshCarsBtn">刷新列表</button>
+      </div>
+      <div class="list" id="dealerCarList"></div>
+    </section>
+
+    <section class="card">
+      <h2>登记车辆</h2>
+      <div class="field">
+        <label for="dealerBrand">品牌</label>
+        <input type="text" id="dealerBrand" placeholder="例如 Toyota Camry">
+      </div>
+      <div class="field">
+        <label for="dealerPrice">价格</label>
+        <input type="text" id="dealerPrice" placeholder="例如 98000">
+      </div>
+      <div class="button-row">
+        <button type="button" id="addDealerCarBtn">登记车辆</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>查询车辆</h2>
+      <div class="field">
+        <label for="userBrand">品牌</label>
+        <input type="text" id="userBrand" placeholder="请输入要查询的品牌">
+      </div>
+      <div class="button-row">
+        <button type="button" id="findCarBtn">查询车辆</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>统一反馈</h2>
+      <p class="section-text">登记、查询、删除后的处理结果会显示在这里。</p>
+      <div class="result" id="proxyResult">等待操作结果...</div>
+    </section>
+  </section>
+</main>
+</body>
+</html>

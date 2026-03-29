@@ -1,0 +1,256 @@
+:root {
+  --bg-start: #fff7ed;
+  --bg-mid: #fde68a;
+  --bg-end: #fca5a5;
+  --surface: rgba(255, 255, 255, 0.86);
+  --surface-strong: rgba(255, 255, 255, 0.96);
+  --border: rgba(148, 67, 25, 0.12);
+  --text-main: #4a2c1a;
+  --text-sub: #7c5a43;
+  --accent: #c2410c;
+  --accent-deep: #9a3412;
+  --shadow: 0 18px 48px rgba(120, 53, 15, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.78), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(255, 255, 255, 0.35), transparent 30%),
+    linear-gradient(135deg, var(--bg-start), var(--bg-mid) 45%, var(--bg-end));
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.hero-card,
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+}
+
+.hero-card {
+  padding: 36px;
+  margin-bottom: 24px;
+}
+
+.page-header {
+  margin-bottom: 22px;
+}
+
+.eyebrow,
+.nav-kicker {
+  margin: 0 0 10px;
+  color: var(--accent-deep);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 48px);
+}
+
+h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+}
+
+.hero-text,
+.section-text {
+  margin: 12px 0 0;
+  color: var(--text-sub);
+  line-height: 1.7;
+}
+
+.card {
+  padding: 28px;
+}
+
+.nav-grid,
+.proxy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.nav-card {
+  display: block;
+  padding: 24px;
+  border-radius: 22px;
+  background: var(--surface-strong);
+  border: 1px solid rgba(194, 65, 12, 0.08);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.nav-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 30px rgba(154, 52, 18, 0.14);
+}
+
+.nav-card p {
+  margin: 0;
+  color: var(--text-sub);
+  line-height: 1.6;
+}
+
+.back-link {
+  display: inline-flex;
+  margin-bottom: 14px;
+  color: var(--accent-deep);
+  font-weight: 700;
+}
+
+.form-card {
+  max-width: 760px;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-sub);
+  font-size: 14px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(154, 52, 18, 0.18);
+  border-radius: 14px;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--text-main);
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: rgba(194, 65, 12, 0.72);
+  box-shadow: 0 0 0 4px rgba(194, 65, 12, 0.12);
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, var(--accent), #ea580c);
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 12px 28px rgba(194, 65, 12, 0.24);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 30px rgba(194, 65, 12, 0.28);
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.button-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.result,
+.list {
+  margin-top: 18px;
+}
+
+.result {
+  min-height: 54px;
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(255, 250, 245, 0.82);
+  border: 1px solid rgba(194, 65, 12, 0.12);
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.checkbox-group {
+  display: grid;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.checkbox-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.checkbox-item input {
+  accent-color: var(--accent);
+}
+
+.list {
+  display: grid;
+  gap: 10px;
+}
+
+.car-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(255, 250, 245, 0.92);
+}
+
+.car-meta {
+  line-height: 1.6;
+}
+
+.empty {
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.68);
+  color: var(--text-sub);
+}
+
+@media (max-width: 768px) {
+  .shell {
+    width: min(100% - 24px, 1120px);
+    padding-top: 20px;
+  }
+
+  .hero-card,
+  .card {
+    padding: 22px;
+    border-radius: 22px;
+  }
+}
